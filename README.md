@@ -82,6 +82,11 @@ cd africlever-accounting
 composer install
 ```
 
+3. **copier le fichier .env.example en .env**
+```bash
+configurer le fichier ".env" pour le base de données
+```
+
 3. **Installer les dépendances Node.js**
 ```bash
 npm install
