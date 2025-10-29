@@ -17,9 +17,9 @@
 </head>
 <body class="min-h-screen" style="background-color: #11325C;">
     <!-- Header -->
-    <header class="flex justify-center items-center p-6">
+    <header class="flex justify-center items-center bg-white p-6">
         <a href="/" class="flex items-center">
-            <span class="text-xl font-bold" style="color: #11325C;">AfriCleverAccounting</span>
+            <img src="{{ asset('images/logo-africlever.png') }}" alt="AfriCleverAccounting" class="h-10 w-auto">
         </a>
     </header>
 
