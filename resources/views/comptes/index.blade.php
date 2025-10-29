@@ -4,7 +4,7 @@
             <h2 class="font-semibold text-xl text-gray-800 leading-tight">
                 {{ __('Mes comptes') }}
             </h2>
-            <a href="{{ route('comptes.create') }}" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
+            <a href="{{ route('comptes.create') }}" class="inline-flex items-center px-4 py-2 rounded-md text-white font-medium" style="background-color:#D7901F;">
                 Nouveau compte
             </a>
         </div>
@@ -32,11 +32,7 @@
                             <div class="flex items-center justify-between mb-4">
                                 <div class="flex items-center">
                                     <div class="flex-shrink-0">
-                                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-                                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
-                                            </svg>
-                                        </div>
+                                        
                                     </div>
                                     <div class="ml-3">
                                         <h3 class="text-lg font-medium text-gray-900">{{ $compte->nom }}</h3>
@@ -85,14 +81,12 @@
                     @endforeach
                 </div>
             @else
-                <div class="text-center py-12">
-                    <svg class="mx-auto h-12 w-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
-                    </svg>
+                <div class="text-center ">
+                   
                     <h3 class="mt-2 text-sm font-medium text-gray-900">Aucun compte</h3>
                     <p class="mt-1 text-sm text-gray-500">Commencez par créer votre premier compte financier.</p>
                     <div class="mt-6">
-                        <a href="{{ route('comptes.create') }}" class="inline-flex items-center px-4 py-2 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                        <a href="{{ route('comptes.create') }}" class="inline-flex items-center px-4 py-2 rounded-md text-white font-medium" style="background-color:#D7901F;">
                             <svg class="-ml-1 mr-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
                             </svg>

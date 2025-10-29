@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Default icon sizing safeguard: any inline SVG without an explicit Tailwind width class
+   will be constrained to 20x20 to prevent overflow across pages */
+a svg:not([class*="w-"]),
+button svg:not([class*="w-"]),
+label svg:not([class*="w-"]),
+span svg:not([class*="w-"]),
+div svg:not([class*="w-"]) {
+  width: 1.25rem; /* 20px */
+  height: 1.25rem; /* 20px */
+}
