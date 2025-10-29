@@ -86,22 +86,6 @@
 
     <!-- Footer -->
     <footer class="absolute bottom-0 left-0 right-0 p-6">
-        <!-- Payment Methods -->
-        <div class="flex justify-center space-x-4 mb-6">
-            <div class="px-4 py-2 rounded-lg text-white font-semibold" style="background-color: #ff6b35;">
-                Orange Money
-            </div>
-            <div class="px-4 py-2 rounded-lg text-white font-semibold" style="background-color: #20b2aa;">
-                Wave
-            </div>
-            <div class="px-4 py-2 rounded-lg text-white font-semibold" style="background-color: #228b22;">
-                Bnp Paribas
-            </div>
-            <div class="px-4 py-2 rounded-lg text-white font-semibold bg-white" style="color: #333;">
-                Ecobank
-            </div>
-        </div>
-
         <!-- Copyright and Language -->
         <div class="flex justify-between items-center text-white">
             <div style="color: #a8b8d8;">
